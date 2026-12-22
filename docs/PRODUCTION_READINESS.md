@@ -124,10 +124,10 @@ public void onMessage(Message message, byte[] pattern) {
 
 ```bash
 # 노출된 항목들
-DB_PASSWORD=zhxhrrkdfurgksqlalfqjsgh1!
-JWT_SECRET=zhxhrdptjtkdydgksmsjwtqlalfqjsghrkdfurgkrpaksemfwk1!
-MINIO_ACCESS_KEY=alsdkdldhrkdfurgksqlalfqjsgh1!
-MAIL_PASSWORD=lloxpvnchliesmci
+DB_PASSWORD=<REDACTED>
+JWT_SECRET=<REDACTED>
+MINIO_ACCESS_KEY=<REDACTED>
+MAIL_PASSWORD=<REDACTED>
 ```
 
 Flutter 쪽에서도 Apple Developer 크리덴셜이 노출됨.

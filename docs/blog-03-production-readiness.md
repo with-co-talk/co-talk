@@ -47,9 +47,9 @@ Spring의 `${변수:기본값}` 문법은 편리하지만, 프로덕션 자격�
 
 ```bash
 # .env (커밋된 상태 — 이미 노출됨)
-DB_PASSWORD=zhxhrrkdfurgksqlalfqjsgh1!
-JWT_SECRET=zhxhrdptjtkdydgksmsjwtqlalfqjsghrkdfurgkrpaksemfwk1!
-MINIO_ACCESS_KEY=alsdkdldhrkdfurgksqlalfqjsgh1!
+DB_PASSWORD=<REDACTED>
+JWT_SECRET=<REDACTED>
+MINIO_ACCESS_KEY=<REDACTED>
 ```
 
 `.gitignore`에 `.env`가 등록되어 있었지만, 등록 전에 이미 한 번 커밋했던 거다. Git 히스토리에는 영원히 남는다.
